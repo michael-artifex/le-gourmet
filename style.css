@@ -1,0 +1,249 @@
+body{
+    margin: 0;
+}
+
+header{
+    margin: 0;
+}
+.navbar{
+    background-color: brown;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+.logo{
+    color: white;
+    font-weight: bolder;
+}
+
+    
+
+.navbar .liens{
+    display: none;
+    list-style: none;
+    gap: 2rem;
+    margin: 0;
+    padding:0;
+}
+.liens a{
+    text-decoration: none;
+    color: white;
+    font-weight: 300;
+}
+.burger{
+    display: block;
+}
+.buttoncommander{
+    display: none;
+}
+/*hero(accueil)*/
+.hero{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 60px;
+}
+.hero-textes{
+    flex: 1;
+    min-width: 0;
+    
+    
+}
+.hero-textes h1{
+    font-weight: bold;
+}
+.hero-textes .presentation{
+    font-style: italic;
+    
+}
+span{
+    color: brown;
+}
+.hero-textes a{
+    text-decoration: none;
+    color: white;
+    font-weight: 300;
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 10px;
+    background-color: brown;
+    
+
+}
+.hero-textes a:hover{
+    background-color: red;
+}
+.hero-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    
+    
+}
+.hero-image {
+    flex: 1;
+    min-width: 0;
+    border: 1px solid black;
+    border-radius: 25px;
+    overflow: hidden;
+
+}
+/*le menu et les carte */
+.menu h2{
+    text-align: center;
+}
+.cartes{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+    
+
+}
+.carte{
+    width: 100%;
+    max-width: 350px;
+    border: 1px solid black;
+    border-radius: 15px;
+    background-color: beige;
+    overflow: hidden;
+    
+
+
+}
+.carte img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+
+    
+}
+.carte p{
+    margin: 15px;
+}
+.carte .nom{
+    font-weight: 900;
+    color: brown;
+    font-size: 20px;
+}
+.carte .Description{
+    font-style: italic;
+    
+
+}
+.carte .prix{
+    border: 1px solid black;
+    border-radius: 5px;
+    padding: 10px;
+    margin: 5px;
+    text-align: center;
+    background-color: brown;
+    color: white;
+    margin: 10px;
+}
+/*a propos */
+.apropos{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgb(247, 214, 214);
+    margin-top: 15px;
+     
+}
+.presentation{
+    margin: 15px;
+
+}
+.apropos img{
+    width: 100%;
+    max-width: 500px;
+    border: 1px solid black;
+    border-radius: 15px;
+    
+}
+/*contact*/
+.contact{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1px;  
+}
+/*pied de page */
+.pieddepage{
+    background-color: black;
+    padding: 10px;
+    color: white;
+
+}
+.avantfin{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: space-around;
+    gap: 20px;
+}
+.logopied{
+    font-weight: bolder;
+}
+.navpied{
+    display: flex;
+    flex-direction: column;
+    
+}
+.lienspied{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.lienspied a{
+    text-decoration: none;
+    color: white;
+
+}
+/*copyright*/
+.pieddepage .copyright{
+    width: 100%;
+    text-align: center;
+    border-top: 1px solid gray;
+    padding-top: 20px;
+    margin: 0;
+}
+
+
+
+
+
+/*le media querrie*/
+/* Écrans de 768px et plus */
+@media(min-width:768px){
+    .burger{
+        display: none;
+    }
+    .navbar .liens{
+        display: flex;
+    }
+    .buttoncommander{
+        display: flex;
+    }
+    /*le hero*/
+    .hero{
+        flex-direction: row;
+        align-items: center;
+        padding: 60px;
+
+    }
+    /*carte du menu direction*/
+    .cartes{
+        flex-direction: row;
+        align-items: center;
+    }
+    /*avantfin*/
+    .avantfin{
+        flex-direction: row;
+    }
+}
